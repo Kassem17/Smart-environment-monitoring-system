@@ -1,0 +1,2024 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+                              build/../../Source/tasks.o (__clzsi2)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o) (__clz_tab)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+                              build/../../Source/queue.o (memcpy)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memset.o)
+                              build/../../Source/stream_buffer.o (memset)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+                              build/main_blinky.o (rand)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+                              build/main_blinky.o (sprintf)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcmp.o)
+                              build/../Common/Minimal/TimerDemo.o (strcmp)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+                              build/riscv-virt.o (strlen)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o) (_svfprintf_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (_free_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o) (_impure_ptr)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (_ldtoa_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (_localeconv_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o) (__global_locale)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (_malloc_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o) (__ascii_mbtowc)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (memchr)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o) (__malloc_lock)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o) (_Balloc)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o) (_sbrk_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (frexp)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o) (strcpy)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (strncpy)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__ssprint_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o) (__ascii_wctomb)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o) (__assert_func)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o) (_calloc_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o) (_ctype_)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o) (fiprintf)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o) (memmove)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o) (_realloc_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o) (errno)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o) (_vfiprintf_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o) (__swsetup_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o) (abort)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o) (_fflush_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o) (__sinit)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o) (_fputwc_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o) (__sfvwrite_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o) (_fwalk)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o) (__smakebuf_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o) (raise)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o) (_kill_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o) (__sread)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o) (__swbuf_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o) (_wcrtomb_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o) (_write_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o) (_close_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o) (_fclose_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o) (_fstat_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o) (_isatty_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o) (_lseek_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o) (_read_r)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o) (_close)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o) (_exit)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o) (_fstat)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o) (_getpid)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o) (_isatty)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o) (_kill)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o) (_lseek)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o) (_read)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o) (_sbrk)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o) (_write)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o) (_conv_stat)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o) (__errno)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__udivdi3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__umoddi3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o) (__divdf3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o) (__muldf3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__eqtf2)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__gttf2)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__lttf2)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__multf3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__subtf3)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__fixtfsi)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__floatsitf)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__extenddftf2)
+c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+                              c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o) (__trunctfdf2)
+
+Discarded input sections
+
+ .text          0x0000000000000000        0x0 build/main.o
+ .data          0x0000000000000000        0x0 build/main.o
+ .bss           0x0000000000000000        0x0 build/main.o
+ .text.vApplicationIdleHook
+                0x0000000000000000        0x2 build/main.o
+ .text.vApplicationTickHook
+                0x0000000000000000        0x2 build/main.o
+ .text          0x0000000000000000        0x0 build/main_blinky.o
+ .data          0x0000000000000000        0x0 build/main_blinky.o
+ .bss           0x0000000000000000        0x0 build/main_blinky.o
+ .text          0x0000000000000000        0x0 build/riscv-virt.o
+ .data          0x0000000000000000        0x0 build/riscv-virt.o
+ .bss           0x0000000000000000        0x0 build/riscv-virt.o
+ .text.xGetCoreID
+                0x0000000000000000        0x6 build/riscv-virt.o
+ .text.handle_trap
+                0x0000000000000000        0x2 build/riscv-virt.o
+ .text          0x0000000000000000        0x0 build/ns16550.o
+ .data          0x0000000000000000        0x0 build/ns16550.o
+ .bss           0x0000000000000000        0x0 build/ns16550.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/EventGroupsDemo.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/EventGroupsDemo.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/EventGroupsDemo.o
+ .text.prvSyncTask
+                0x0000000000000000       0xe0 build/../Common/Minimal/EventGroupsDemo.o
+ .text.prvTestSlaveTask
+                0x0000000000000000      0x172 build/../Common/Minimal/EventGroupsDemo.o
+ .text.prvTestMasterTask
+                0x0000000000000000      0x55e build/../Common/Minimal/EventGroupsDemo.o
+ .rodata.vStartEventGroupTasks.str1.4
+                0x0000000000000000       0x15 build/../Common/Minimal/EventGroupsDemo.o
+ .text.vStartEventGroupTasks
+                0x0000000000000000       0xe4 build/../Common/Minimal/EventGroupsDemo.o
+ .text.vPeriodicEventGroupsProcessing
+                0x0000000000000000       0xf2 build/../Common/Minimal/EventGroupsDemo.o
+ .text.xAreEventGroupTasksStillRunning
+                0x0000000000000000       0x70 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulISRCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulPreviousISRCycles.0
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulPreviousSetBitCycles.2
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulPreviousWaitBitCycles.1
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulTestMasterCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.ulTestSlaveCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xCallCount.4
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xEventGroup
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xISREventGroup
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xISRTestError.3
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xSyncTask1
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .sbss.xSyncTask2
+                0x0000000000000000        0x4 build/../Common/Minimal/EventGroupsDemo.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/EventGroupsDemo.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/EventGroupsDemo.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/TaskNotify.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/TaskNotify.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/TaskNotify.o
+ .text.prvRand  0x0000000000000000       0x22 build/../Common/Minimal/TaskNotify.o
+ .text.prvNotifyingTimer
+                0x0000000000000000       0x42 build/../Common/Minimal/TaskNotify.o
+ .rodata.prvNotifiedTask.str1.4
+                0x0000000000000000       0x19 build/../Common/Minimal/TaskNotify.o
+ .text.prvNotifiedTask
+                0x0000000000000000      0x89c build/../Common/Minimal/TaskNotify.o
+ .text.prvSuspendedTaskTimerTestCallback
+                0x0000000000000000       0x84 build/../Common/Minimal/TaskNotify.o
+ .rodata.vStartTaskNotifyTask.str1.4
+                0x0000000000000000        0x9 build/../Common/Minimal/TaskNotify.o
+ .text.vStartTaskNotifyTask
+                0x0000000000000000       0x42 build/../Common/Minimal/TaskNotify.o
+ .text.xNotifyTaskFromISR
+                0x0000000000000000       0xda build/../Common/Minimal/TaskNotify.o
+ .text.xAreTaskNotificationTasksStillRunning
+                0x0000000000000000       0x58 build/../Common/Minimal/TaskNotify.o
+ .sbss.ulCallCount.3
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.ulLastNotifyCycleCount.0
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.ulNotifyCycleCount
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.ulTimerNotificationsReceived
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.ulTimerNotificationsSent
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.uxNextRand
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.xAPIToUse.1
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.xCallCount.2
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.xTaskToNotify
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sbss.xTimer   0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .sdata.xErrorStatus
+                0x0000000000000000        0x4 build/../Common/Minimal/TaskNotify.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/TaskNotify.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/TaskNotify.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/TimerDemo.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/TimerDemo.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/TimerDemo.o
+ .text.prvISRAutoReloadTimerCallback
+                0x0000000000000000       0x14 build/../Common/Minimal/TimerDemo.o
+ .text.prvISROneShotTimerCallback
+                0x0000000000000000       0x14 build/../Common/Minimal/TimerDemo.o
+ .text.prvOneShotTimerCallback
+                0x0000000000000000       0x5e build/../Common/Minimal/TimerDemo.o
+ .rodata.prvTimerTestTask.str1.4
+                0x0000000000000000        0xe build/../Common/Minimal/TimerDemo.o
+ .text.prvTimerTestTask
+                0x0000000000000000      0x8e6 build/../Common/Minimal/TimerDemo.o
+ .text.prvAutoReloadTimerCallback
+                0x0000000000000000       0x7e build/../Common/Minimal/TimerDemo.o
+ .rodata.vStartTimerDemoTask.str1.4
+                0x0000000000000000       0x24 build/../Common/Minimal/TimerDemo.o
+ .text.vStartTimerDemoTask
+                0x0000000000000000      0x256 build/../Common/Minimal/TimerDemo.o
+ .text.vTimerDemoIncludeBacklogTests
+                0x0000000000000000        0xa build/../Common/Minimal/TimerDemo.o
+ .text.xAreTimerDemoTasksStillRunning
+                0x0000000000000000       0x84 build/../Common/Minimal/TimerDemo.o
+ .text.vTimerPeriodicISRTests
+                0x0000000000000000      0x39e build/../Common/Minimal/TimerDemo.o
+ .bss.xAutoReloadTimers
+                0x0000000000000000       0x1c build/../Common/Minimal/TimerDemo.o
+ .sbss.ucAutoReloadTimerCounters
+                0x0000000000000000        0x7 build/../Common/Minimal/TimerDemo.o
+ .sbss.ucISRAutoReloadTimerCounter
+                0x0000000000000000        0x1 build/../Common/Minimal/TimerDemo.o
+ .sbss.ucISROneShotTimerCounter
+                0x0000000000000000        0x1 build/../Common/Minimal/TimerDemo.o
+ .sbss.ucIsBacklogDemoEnabled
+                0x0000000000000000        0x1 build/../Common/Minimal/TimerDemo.o
+ .sbss.ucIsStopNeededInTimerZeroCallback
+                0x0000000000000000        0x1 build/../Common/Minimal/TimerDemo.o
+ .sbss.ucOneShotTimerCounter
+                0x0000000000000000        0x1 build/../Common/Minimal/TimerDemo.o
+ .sbss.ulLastLoopCounter.1
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.ulLoopCounter
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.uxCallCount.4
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xBasePeriod
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xISRAutoReloadTimer
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xISROneShotTimer
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xIterationsWithoutCounterIncrement.2
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xLastCycleFrequency.3
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sbss.xOneShotTimer
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sdata.uxTick.0
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .sdata.xTestStatus
+                0x0000000000000000        0x4 build/../Common/Minimal/TimerDemo.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/TimerDemo.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/TimerDemo.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/blocktim.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/blocktim.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/blocktim.o
+ .text.vSecondaryBlockTimeTestTask
+                0x0000000000000000      0x10c build/../Common/Minimal/blocktim.o
+ .text.vPrimaryBlockTimeTestTask
+                0x0000000000000000      0x45c build/../Common/Minimal/blocktim.o
+ .rodata.vCreateBlockTimeTasks.str1.4
+                0x0000000000000000       0x23 build/../Common/Minimal/blocktim.o
+ .text.vCreateBlockTimeTasks
+                0x0000000000000000       0x80 build/../Common/Minimal/blocktim.o
+ .text.xAreBlockTimeTestTasksStillRunning
+                0x0000000000000000       0x58 build/../Common/Minimal/blocktim.o
+ .sbss.xErrorOccurred
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xLastPrimaryCycleCount.1
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xLastSecondaryCycleCount.0
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xPrimaryCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xRunIndicator
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xSecondary
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xSecondaryCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .sbss.xTestQueue
+                0x0000000000000000        0x4 build/../Common/Minimal/blocktim.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/blocktim.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/blocktim.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/dynamic.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/dynamic.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/dynamic.o
+ .text.vQueueReceiveWhenSuspendedTask
+                0x0000000000000000       0x80 build/../Common/Minimal/dynamic.o
+ .text.vQueueSendWhenSuspendedTask
+                0x0000000000000000       0x64 build/../Common/Minimal/dynamic.o
+ .text.vLimitedIncrementTask
+                0x0000000000000000       0x30 build/../Common/Minimal/dynamic.o
+ .text.vCounterControlTask
+                0x0000000000000000      0x14e build/../Common/Minimal/dynamic.o
+ .text.vContinuousIncrementTask
+                0x0000000000000000       0x82 build/../Common/Minimal/dynamic.o
+ .rodata.vStartDynamicPriorityTasks.str1.4
+                0x0000000000000000       0x40 build/../Common/Minimal/dynamic.o
+ .text.vStartDynamicPriorityTasks
+                0x0000000000000000       0xf8 build/../Common/Minimal/dynamic.o
+ .text.xAreDynamicPriorityTasksStillRunning
+                0x0000000000000000       0x6c build/../Common/Minimal/dynamic.o
+ .sbss.ulCounter
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.ulExpectedValue
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.ulLastExpectedValue.0
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.ulValueToSend.2
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.usCheckVariable
+                0x0000000000000000        0x2 build/../Common/Minimal/dynamic.o
+ .sbss.usLastTaskCheck.1
+                0x0000000000000000        0x2 build/../Common/Minimal/dynamic.o
+ .sbss.xContinuousIncrementHandle
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.xLimitedIncrementHandle
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.xSuspendedQueueReceiveError
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.xSuspendedQueueSendError
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .sbss.xSuspendedTestQueue
+                0x0000000000000000        0x4 build/../Common/Minimal/dynamic.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/dynamic.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/dynamic.o
+ .text          0x0000000000000000        0x0 build/../Common/Minimal/recmutex.o
+ .data          0x0000000000000000        0x0 build/../Common/Minimal/recmutex.o
+ .bss           0x0000000000000000        0x0 build/../Common/Minimal/recmutex.o
+ .text.prvRecursiveMutexPollingTask
+                0x0000000000000000      0x162 build/../Common/Minimal/recmutex.o
+ .text.prvRecursiveMutexBlockingTask
+                0x0000000000000000       0xcc build/../Common/Minimal/recmutex.o
+ .text.prvRecursiveMutexControllingTask
+                0x0000000000000000       0xf0 build/../Common/Minimal/recmutex.o
+ .rodata.vStartRecursiveMutexTasks.str1.4
+                0x0000000000000000       0x25 build/../Common/Minimal/recmutex.o
+ .text.vStartRecursiveMutexTasks
+                0x0000000000000000       0xa4 build/../Common/Minimal/recmutex.o
+ .text.xAreRecursiveMutexTasksStillRunning
+                0x0000000000000000       0xb6 build/../Common/Minimal/recmutex.o
+ .sbss.uxBlockingCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.uxControllingCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.uxLastBlockingCycles.1
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.uxLastControllingCycles.2
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.uxLastPollingCycles.0
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.uxPollingCycles
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xBlockingIsSuspended
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xBlockingTaskHandle
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xControllingIsSuspended
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xControllingTaskHandle
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xErrorOccurred
+                0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .sbss.xMutex   0x0000000000000000        0x4 build/../Common/Minimal/recmutex.o
+ .comment       0x0000000000000000       0x13 build/../Common/Minimal/recmutex.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../Common/Minimal/recmutex.o
+ .text          0x0000000000000000        0x0 build/../../Source/event_groups.o
+ .data          0x0000000000000000        0x0 build/../../Source/event_groups.o
+ .bss           0x0000000000000000        0x0 build/../../Source/event_groups.o
+ .text.xEventGroupCreate
+                0x0000000000000000       0x2c build/../../Source/event_groups.o
+ .text.xEventGroupWaitBits
+                0x0000000000000000      0x126 build/../../Source/event_groups.o
+ .text.xEventGroupClearBits
+                0x0000000000000000       0x54 build/../../Source/event_groups.o
+ .text.xEventGroupGetBitsFromISR
+                0x0000000000000000        0x4 build/../../Source/event_groups.o
+ .text.xEventGroupSetBits
+                0x0000000000000000       0xd2 build/../../Source/event_groups.o
+ .text.xEventGroupSync
+                0x0000000000000000      0x198 build/../../Source/event_groups.o
+ .text.vEventGroupDelete
+                0x0000000000000000       0x72 build/../../Source/event_groups.o
+ .text.vEventGroupSetBitsCallback
+                0x0000000000000000        0x8 build/../../Source/event_groups.o
+ .text.vEventGroupClearBitsCallback
+                0x0000000000000000       0x54 build/../../Source/event_groups.o
+ .comment       0x0000000000000000       0x13 build/../../Source/event_groups.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../../Source/event_groups.o
+ .text          0x0000000000000000        0x0 build/../../Source/list.o
+ .data          0x0000000000000000        0x0 build/../../Source/list.o
+ .bss           0x0000000000000000        0x0 build/../../Source/list.o
+ .text.vListInsertEnd
+                0x0000000000000000       0x18 build/../../Source/list.o
+ .text          0x0000000000000000        0x0 build/../../Source/queue.o
+ .data          0x0000000000000000        0x0 build/../../Source/queue.o
+ .bss           0x0000000000000000        0x0 build/../../Source/queue.o
+ .text.xQueueGetMutexHolder
+                0x0000000000000000       0x36 build/../../Source/queue.o
+ .text.xQueueGetMutexHolderFromISR
+                0x0000000000000000       0x24 build/../../Source/queue.o
+ .text.xQueueCreateCountingSemaphore
+                0x0000000000000000       0x38 build/../../Source/queue.o
+ .text.xQueueCreateMutex
+                0x0000000000000000       0x50 build/../../Source/queue.o
+ .text.xQueueGiveMutexRecursive
+                0x0000000000000000       0x54 build/../../Source/queue.o
+ .text.xQueueGenericSendFromISR
+                0x0000000000000000       0xf4 build/../../Source/queue.o
+ .text.xQueueGiveFromISR
+                0x0000000000000000       0xb8 build/../../Source/queue.o
+ .text.xQueueSemaphoreTake
+                0x0000000000000000      0x222 build/../../Source/queue.o
+ .text.xQueueTakeMutexRecursive
+                0x0000000000000000       0x5e build/../../Source/queue.o
+ .text.xQueuePeek
+                0x0000000000000000      0x1dc build/../../Source/queue.o
+ .text.xQueueReceiveFromISR
+                0x0000000000000000       0xf2 build/../../Source/queue.o
+ .text.xQueuePeekFromISR
+                0x0000000000000000       0x86 build/../../Source/queue.o
+ .text.uxQueueMessagesWaiting
+                0x0000000000000000       0x44 build/../../Source/queue.o
+ .text.uxQueueSpacesAvailable
+                0x0000000000000000       0x4c build/../../Source/queue.o
+ .text.uxQueueMessagesWaitingFromISR
+                0x0000000000000000       0x1e build/../../Source/queue.o
+ .text.vQueueDelete
+                0x0000000000000000       0x88 build/../../Source/queue.o
+ .text.uxQueueGetQueueItemSize
+                0x0000000000000000        0x4 build/../../Source/queue.o
+ .text.uxQueueGetQueueLength
+                0x0000000000000000        0x4 build/../../Source/queue.o
+ .text.xQueueIsQueueEmptyFromISR
+                0x0000000000000000       0x26 build/../../Source/queue.o
+ .text.xQueueIsQueueFullFromISR
+                0x0000000000000000       0x2e build/../../Source/queue.o
+ .text.pcQueueGetName
+                0x0000000000000000       0x66 build/../../Source/queue.o
+ .text.vQueueUnregisterQueue
+                0x0000000000000000       0x6e build/../../Source/queue.o
+ .text          0x0000000000000000        0x0 build/../../Source/stream_buffer.o
+ .data          0x0000000000000000        0x0 build/../../Source/stream_buffer.o
+ .bss           0x0000000000000000        0x0 build/../../Source/stream_buffer.o
+ .text.prvWriteBytesToBuffer
+                0x0000000000000000       0xa6 build/../../Source/stream_buffer.o
+ .text.prvWriteMessageToBuffer
+                0x0000000000000000       0x78 build/../../Source/stream_buffer.o
+ .text.prvReadBytesFromBuffer
+                0x0000000000000000       0xc8 build/../../Source/stream_buffer.o
+ .text.prvReadMessageFromBuffer
+                0x0000000000000000       0x70 build/../../Source/stream_buffer.o
+ .text.xStreamBufferGenericCreate
+                0x0000000000000000       0xc4 build/../../Source/stream_buffer.o
+ .text.vStreamBufferDelete
+                0x0000000000000000       0x56 build/../../Source/stream_buffer.o
+ .text.xStreamBufferReset
+                0x0000000000000000       0xaa build/../../Source/stream_buffer.o
+ .text.xStreamBufferResetFromISR
+                0x0000000000000000       0x82 build/../../Source/stream_buffer.o
+ .text.xStreamBufferSetTriggerLevel
+                0x0000000000000000       0x30 build/../../Source/stream_buffer.o
+ .text.xStreamBufferSpacesAvailable
+                0x0000000000000000       0x3a build/../../Source/stream_buffer.o
+ .text.xStreamBufferBytesAvailable
+                0x0000000000000000       0x2c build/../../Source/stream_buffer.o
+ .text.xStreamBufferSend
+                0x0000000000000000      0x1a4 build/../../Source/stream_buffer.o
+ .text.xStreamBufferSendFromISR
+                0x0000000000000000       0xb6 build/../../Source/stream_buffer.o
+ .text.xStreamBufferReceive
+                0x0000000000000000      0x13a build/../../Source/stream_buffer.o
+ .text.xStreamBufferNextMessageLengthBytes
+                0x0000000000000000       0x6a build/../../Source/stream_buffer.o
+ .text.xStreamBufferReceiveFromISR
+                0x0000000000000000       0x8c build/../../Source/stream_buffer.o
+ .text.xStreamBufferIsEmpty
+                0x0000000000000000       0x2e build/../../Source/stream_buffer.o
+ .text.xStreamBufferIsFull
+                0x0000000000000000       0x4c build/../../Source/stream_buffer.o
+ .text.xStreamBufferSendCompletedFromISR
+                0x0000000000000000       0x40 build/../../Source/stream_buffer.o
+ .text.xStreamBufferReceiveCompletedFromISR
+                0x0000000000000000       0x40 build/../../Source/stream_buffer.o
+ .text.uxStreamBufferGetStreamBufferNotificationIndex
+                0x0000000000000000       0x1e build/../../Source/stream_buffer.o
+ .text.vStreamBufferSetStreamBufferNotificationIndex
+                0x0000000000000000       0x52 build/../../Source/stream_buffer.o
+ .comment       0x0000000000000000       0x13 build/../../Source/stream_buffer.o
+ .riscv.attributes
+                0x0000000000000000       0x2b build/../../Source/stream_buffer.o
+ .text          0x0000000000000000        0x0 build/../../Source/tasks.o
+ .data          0x0000000000000000        0x0 build/../../Source/tasks.o
+ .bss           0x0000000000000000        0x0 build/../../Source/tasks.o
+ .text.prvSearchForNameWithinSingleList
+                0x0000000000000000       0x40 build/../../Source/tasks.o
+ .text.vTaskDelete
+                0x0000000000000000      0x178 build/../../Source/tasks.o
+ .text.eTaskGetState
+                0x0000000000000000       0xb0 build/../../Source/tasks.o
+ .text.uxTaskPriorityGet
+                0x0000000000000000       0x22 build/../../Source/tasks.o
+ .text.uxTaskPriorityGetFromISR
+                0x0000000000000000       0x12 build/../../Source/tasks.o
+ .text.uxTaskBasePriorityGet
+                0x0000000000000000       0x22 build/../../Source/tasks.o
+ .text.uxTaskBasePriorityGetFromISR
+                0x0000000000000000       0x12 build/../../Source/tasks.o
+ .text.vTaskPrioritySet
+                0x0000000000000000      0x14c build/../../Source/tasks.o
+ .text.vTaskSuspend
+                0x0000000000000000      0x190 build/../../Source/tasks.o
+ .text.vTaskResume
+                0x0000000000000000      0x116 build/../../Source/tasks.o
+ .text.xTaskResumeFromISR
+                0x0000000000000000      0x100 build/../../Source/tasks.o
+ .text.vTaskEndScheduler
+                0x0000000000000000       0x44 build/../../Source/tasks.o
+ .text.vTaskDelay
+                0x0000000000000000       0x62 build/../../Source/tasks.o
+ .text.xTaskGetTickCountFromISR
+                0x0000000000000000        0xa build/../../Source/tasks.o
+ .text.uxTaskGetNumberOfTasks
+                0x0000000000000000        0xa build/../../Source/tasks.o
+ .text.pcTaskGetName
+                0x0000000000000000       0x2c build/../../Source/tasks.o
+ .text.xTaskGetHandle
+                0x0000000000000000       0xde build/../../Source/tasks.o
+ .text.xTaskCatchUpTicks
+                0x0000000000000000       0x58 build/../../Source/tasks.o
+ .text.xTaskAbortDelay
+                0x0000000000000000       0xf8 build/../../Source/tasks.o
+ .text.vTaskPlaceOnUnorderedEventList
+                0x0000000000000000       0x8a build/../../Source/tasks.o
+ .text.vTaskRemoveFromUnorderedEventList
+                0x0000000000000000      0x102 build/../../Source/tasks.o
+ .text.vTaskSetTimeOutState
+                0x0000000000000000       0x44 build/../../Source/tasks.o
+ .text.xTaskGetCurrentTaskHandle
+                0x0000000000000000        0xa build/../../Source/tasks.o
+ .text.xTaskGetCurrentTaskHandleForCore
+                0x0000000000000000       0x10 build/../../Source/tasks.o
+ .text.xTaskPriorityInherit
+                0x0000000000000000       0xf4 build/../../Source/tasks.o
+ .text.vTaskPriorityDisinheritAfterTimeout
+                0x0000000000000000       0xf6 build/../../Source/tasks.o
+ .text.uxTaskResetEventItemValue
+                0x0000000000000000       0x1a build/../../Source/tasks.o
+ .text.pvTaskIncrementMutexHeldCount
+                0x0000000000000000       0x12 build/../../Source/tasks.o
+ .text.ulTaskGenericNotifyTake
+                0x0000000000000000      0x10e build/../../Source/tasks.o
+ .text.xTaskGenericNotifyWait
+                0x0000000000000000      0x136 build/../../Source/tasks.o
+ .text.xTaskGenericNotify
+                0x0000000000000000      0x192 build/../../Source/tasks.o
+ .rodata.xTaskGenericNotify
+                0x0000000000000000       0x14 build/../../Source/tasks.o
+ .text.xTaskGenericNotifyFromISR
+                0x0000000000000000      0x1bc build/../../Source/tasks.o
+ .rodata.xTaskGenericNotifyFromISR
+                0x0000000000000000       0x14 build/../../Source/tasks.o
+ .text.vTaskGenericNotifyGiveFromISR
+                0x0000000000000000      0x128 build/../../Source/tasks.o
+ .text.xTaskGenericNotifyStateClear
+                0x0000000000000000       0x5a build/../../Source/tasks.o
+ .text.ulTaskGenericNotifyValueClear
+                0x0000000000000000       0x58 build/../../Source/tasks.o
+ .text.vTaskResetState
+                0x0000000000000000       0x62 build/../../Source/tasks.o
+ .text          0x0000000000000000        0x0 build/../../Source/timers.o
+ .data          0x0000000000000000        0x0 build/../../Source/timers.o
+ .bss           0x0000000000000000        0x0 build/../../Source/timers.o
+ .text.xTimerCreate
+                0x0000000000000000       0x80 build/../../Source/timers.o
+ .text.xTimerGenericCommandFromTask
+                0x0000000000000000       0x96 build/../../Source/timers.o
+ .text.xTimerGenericCommandFromISR
+                0x0000000000000000       0x68 build/../../Source/timers.o
+ .text.xTimerGetTimerDaemonTaskHandle
+                0x0000000000000000       0x2c build/../../Source/timers.o
+ .text.xTimerGetPeriod
+                0x0000000000000000       0x1e build/../../Source/timers.o
+ .text.vTimerSetReloadMode
+                0x0000000000000000       0x70 build/../../Source/timers.o
+ .text.xTimerGetReloadMode
+                0x0000000000000000       0x50 build/../../Source/timers.o
+ .text.uxTimerGetReloadMode
+                0x0000000000000000       0x50 build/../../Source/timers.o
+ .text.xTimerGetExpiryTime
+                0x0000000000000000       0x1e build/../../Source/timers.o
+ .text.pcTimerGetName
+                0x0000000000000000       0x1e build/../../Source/timers.o
+ .text.xTimerIsTimerActive
+                0x0000000000000000       0x4c build/../../Source/timers.o
+ .text.pvTimerGetTimerID
+                0x0000000000000000       0x44 build/../../Source/timers.o
+ .text.vTimerSetTimerID
+                0x0000000000000000       0x48 build/../../Source/timers.o
+ .text.xTimerPendFunctionCallFromISR
+                0x0000000000000000       0x32 build/../../Source/timers.o
+ .text.xTimerPendFunctionCall
+                0x0000000000000000       0x5a build/../../Source/timers.o
+ .text.vTimerResetState
+                0x0000000000000000       0x12 build/../../Source/timers.o
+ .text          0x0000000000000000        0x0 build/../../Source/portable/MemMang/heap_4.o
+ .data          0x0000000000000000        0x0 build/../../Source/portable/MemMang/heap_4.o
+ .bss           0x0000000000000000        0x0 build/../../Source/portable/MemMang/heap_4.o
+ .text.xPortGetFreeHeapSize
+                0x0000000000000000        0xa build/../../Source/portable/MemMang/heap_4.o
+ .text.xPortGetMinimumEverFreeHeapSize
+                0x0000000000000000        0xa build/../../Source/portable/MemMang/heap_4.o
+ .text.vPortInitialiseBlocks
+                0x0000000000000000        0x2 build/../../Source/portable/MemMang/heap_4.o
+ .text.pvPortCalloc
+                0x0000000000000000       0x48 build/../../Source/portable/MemMang/heap_4.o
+ .text.vPortGetHeapStats
+                0x0000000000000000       0xb8 build/../../Source/portable/MemMang/heap_4.o
+ .text.vPortHeapResetState
+                0x0000000000000000       0x2a build/../../Source/portable/MemMang/heap_4.o
+ .text          0x0000000000000000        0x0 build/../../Source/portable/GCC/RISC-V/port.o
+ .data          0x0000000000000000        0x0 build/../../Source/portable/GCC/RISC-V/port.o
+ .bss           0x0000000000000000        0x0 build/../../Source/portable/GCC/RISC-V/port.o
+ .text.vPortEndScheduler
+                0x0000000000000000        0x2 build/../../Source/portable/GCC/RISC-V/port.o
+ .srodata.ullMachineTimerCompareRegisterBase
+                0x0000000000000000        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+ .text          0x0000000000000000        0x0 build/start.o
+ .data          0x0000000000000000        0x0 build/start.o
+ .bss           0x0000000000000000        0x0 build/start.o
+ .eh_frame      0x0000000000000000       0x2c build/start.o
+ .text          0x0000000000000000       0x80 build/vector.o
+ .data          0x0000000000000000        0x0 build/vector.o
+ .bss           0x0000000000000000        0x0 build/vector.o
+ .riscv.attributes
+                0x0000000000000000       0x29 build/vector.o
+ .data          0x0000000000000000        0x0 build/../../Source/portable/GCC/RISC-V/portASM.o
+ .bss           0x0000000000000000        0x0 build/../../Source/portable/GCC/RISC-V/portASM.o
+ .text.freertos_risc_v_exception_handler
+                0x0000000000000000      0x14e build/../../Source/portable/GCC/RISC-V/portASM.o
+ .text.freertos_risc_v_interrupt_handler
+                0x0000000000000000       0xd8 build/../../Source/portable/GCC/RISC-V/portASM.o
+ .text.freertos_risc_v_mtimer_interrupt_handler
+                0x0000000000000000      0x118 build/../../Source/portable/GCC/RISC-V/portASM.o
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .text          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memset.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memset.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcmp.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcmp.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+ .text          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+ .sbss          0x0000000000000000        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+ .text          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+ .text          0x0000000000000000      0x146 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .eh_frame      0x0000000000000000       0x28 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .data          0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+ .bss           0x0000000000000000        0x0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x0000000080000000 0x0000000000080000 axr
+ram              0x0000000080080000 0x0000000000080000 axw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+                0x000000000000012c                __stack_size = 0x12c
+LOAD build/main.o
+LOAD build/main_blinky.o
+LOAD build/riscv-virt.o
+LOAD build/ns16550.o
+LOAD build/../Common/Minimal/EventGroupsDemo.o
+LOAD build/../Common/Minimal/TaskNotify.o
+LOAD build/../Common/Minimal/TimerDemo.o
+LOAD build/../Common/Minimal/blocktim.o
+LOAD build/../Common/Minimal/dynamic.o
+LOAD build/../Common/Minimal/recmutex.o
+LOAD build/../../Source/event_groups.o
+LOAD build/../../Source/list.o
+LOAD build/../../Source/queue.o
+LOAD build/../../Source/stream_buffer.o
+LOAD build/../../Source/tasks.o
+LOAD build/../../Source/timers.o
+LOAD build/../../Source/portable/MemMang/heap_4.o
+LOAD build/../../Source/portable/GCC/RISC-V/port.o
+LOAD build/start.o
+LOAD build/vector.o
+LOAD build/../../Source/portable/GCC/RISC-V/portASM.o
+LOAD c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a
+START GROUP
+LOAD c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a
+LOAD c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a
+END GROUP
+LOAD c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a
+
+.init           0x0000000080000000       0x76
+                0x0000000080000000                _text = .
+ *(SORT_NONE(.init))
+ .init          0x0000000080000000       0x76 build/start.o
+                0x0000000080000000                _start
+
+.text           0x0000000080000100     0xe552
+ *(.text.unlikely .text.unlikely.*)
+ *(.text.startup .text.startup.*)
+ .text.startup.main
+                0x0000000080000100        0xe build/main.o
+                0x0000000080000100                main
+ *(.text .text.*)
+ .text.vApplicationMallocFailedHook
+                0x000000008000010e        0x6 build/main.o
+                0x000000008000010e                vApplicationMallocFailedHook
+ .text.vApplicationStackOverflowHook
+                0x0000000080000114        0x6 build/main.o
+                0x0000000080000114                vApplicationStackOverflowHook
+ .text.vAssertCalled
+                0x000000008000011a       0x1e build/main.o
+                0x000000008000011a                vAssertCalled
+ .text.vMonitorTask
+                0x0000000080000138       0xd4 build/main_blinky.o
+ .text.vLightTask
+                0x000000008000020c       0x56 build/main_blinky.o
+ .text.vAQTask  0x0000000080000262       0x56 build/main_blinky.o
+ .text.vHumTask
+                0x00000000800002b8       0x50 build/main_blinky.o
+ .text.vTempTask
+                0x0000000080000308       0x4a build/main_blinky.o
+ .text.main_blinky
+                0x0000000080000352       0xc2 build/main_blinky.o
+                0x0000000080000352                main_blinky
+ .text.vSendString
+                0x0000000080000414       0x62 build/riscv-virt.o
+                0x0000000080000414                vSendString
+ .text.vOutNS16550
+                0x0000000080000476       0x14 build/ns16550.o
+                0x0000000080000476                vOutNS16550
+ .text.vListInitialise
+                0x000000008000048a       0x14 build/../../Source/list.o
+                0x000000008000048a                vListInitialise
+ .text.vListInitialiseItem
+                0x000000008000049e        0x6 build/../../Source/list.o
+                0x000000008000049e                vListInitialiseItem
+ .text.vListInsert
+                0x00000000800004a4       0x2e build/../../Source/list.o
+                0x00000000800004a4                vListInsert
+ .text.uxListRemove
+                0x00000000800004d2       0x2e build/../../Source/list.o
+                0x00000000800004d2                uxListRemove
+ .text.prvCopyDataToQueue
+                0x0000000080000500       0xa8 build/../../Source/queue.o
+ .text.prvUnlockQueue
+                0x00000000800005a8       0xf4 build/../../Source/queue.o
+ .text.xQueueGenericReset
+                0x000000008000069c       0xa0 build/../../Source/queue.o
+                0x000000008000069c                xQueueGenericReset
+ .text.xQueueGenericCreate
+                0x000000008000073c       0x7e build/../../Source/queue.o
+                0x000000008000073c                xQueueGenericCreate
+ .text.xQueueGenericSend
+                0x00000000800007ba      0x18c build/../../Source/queue.o
+                0x00000000800007ba                xQueueGenericSend
+ .text.xQueueReceive
+                0x0000000080000946      0x192 build/../../Source/queue.o
+                0x0000000080000946                xQueueReceive
+ .text.vQueueAddToRegistry
+                0x0000000080000ad8       0x96 build/../../Source/queue.o
+                0x0000000080000ad8                vQueueAddToRegistry
+ .text.vQueueWaitForMessageRestricted
+                0x0000000080000b6e       0x60 build/../../Source/queue.o
+                0x0000000080000b6e                vQueueWaitForMessageRestricted
+ .text.prvAddCurrentTaskToDelayedList
+                0x0000000080000bce       0xea build/../../Source/tasks.o
+ .text.vTaskSwitchContext.part.0
+                0x0000000080000cb8       0xb6 build/../../Source/tasks.o
+ .text.prvCheckTasksWaitingTermination
+                0x0000000080000d6e       0x86 build/../../Source/tasks.o
+ .text.prvIdleTask
+                0x0000000080000df4       0x24 build/../../Source/tasks.o
+ .text.xTaskIncrementTick.part.0
+                0x0000000080000e18      0x1a8 build/../../Source/tasks.o
+ .text.xTaskCreate
+                0x0000000080000fc0      0x244 build/../../Source/tasks.o
+                0x0000000080000fc0                xTaskCreate
+ .text.vTaskStartScheduler
+                0x0000000080001204       0xb0 build/../../Source/tasks.o
+                0x0000000080001204                vTaskStartScheduler
+ .text.vTaskSuspendAll
+                0x00000000800012b4       0x10 build/../../Source/tasks.o
+                0x00000000800012b4                vTaskSuspendAll
+ .text.xTaskResumeAll
+                0x00000000800012c4      0x1b0 build/../../Source/tasks.o
+                0x00000000800012c4                xTaskResumeAll
+ .text.xTaskDelayUntil
+                0x0000000080001474       0x7c build/../../Source/tasks.o
+                0x0000000080001474                xTaskDelayUntil
+ .text.xTaskGetTickCount
+                0x00000000800014f0        0xa build/../../Source/tasks.o
+                0x00000000800014f0                xTaskGetTickCount
+ .text.xTaskIncrementTick
+                0x00000000800014fa       0x20 build/../../Source/tasks.o
+                0x00000000800014fa                xTaskIncrementTick
+ .text.vTaskSwitchContext
+                0x000000008000151a       0x1a build/../../Source/tasks.o
+                0x000000008000151a                vTaskSwitchContext
+ .text.vTaskPlaceOnEventList
+                0x0000000080001534       0x30 build/../../Source/tasks.o
+                0x0000000080001534                vTaskPlaceOnEventList
+ .text.vTaskPlaceOnEventListRestricted
+                0x0000000080001564       0x6a build/../../Source/tasks.o
+                0x0000000080001564                vTaskPlaceOnEventListRestricted
+ .text.xTaskRemoveFromEventList
+                0x00000000800015ce       0xe6 build/../../Source/tasks.o
+                0x00000000800015ce                xTaskRemoveFromEventList
+ .text.vTaskInternalSetTimeOutState
+                0x00000000800016b4       0x16 build/../../Source/tasks.o
+                0x00000000800016b4                vTaskInternalSetTimeOutState
+ .text.xTaskCheckForTimeOut
+                0x00000000800016ca       0xaa build/../../Source/tasks.o
+                0x00000000800016ca                xTaskCheckForTimeOut
+ .text.vTaskMissedYield
+                0x0000000080001774        0xc build/../../Source/tasks.o
+                0x0000000080001774                vTaskMissedYield
+ .text.xTaskGetSchedulerState
+                0x0000000080001780       0x1c build/../../Source/tasks.o
+                0x0000000080001780                xTaskGetSchedulerState
+ .text.xTaskPriorityDisinherit
+                0x000000008000179c       0xca build/../../Source/tasks.o
+                0x000000008000179c                xTaskPriorityDisinherit
+ .text.prvCheckForValidListAndQueue
+                0x0000000080001866       0x82 build/../../Source/timers.o
+ .text.prvReloadTimer
+                0x00000000800018e8       0x6a build/../../Source/timers.o
+ .text.prvProcessExpiredTimer
+                0x0000000080001952       0x4c build/../../Source/timers.o
+ .text.prvTimerTask
+                0x000000008000199e      0x20e build/../../Source/timers.o
+ .text.xTimerCreateTimerTask
+                0x0000000080001bac       0x42 build/../../Source/timers.o
+                0x0000000080001bac                xTimerCreateTimerTask
+ .text.pvPortMalloc
+                0x0000000080001bee      0x204 build/../../Source/portable/MemMang/heap_4.o
+                0x0000000080001bee                pvPortMalloc
+ .text.vPortFree
+                0x0000000080001df2      0x11c build/../../Source/portable/MemMang/heap_4.o
+                0x0000000080001df2                vPortFree
+ .text.vPortSetupTimerInterrupt
+                0x0000000080001f0e       0x68 build/../../Source/portable/GCC/RISC-V/port.o
+                0x0000000080001f0e                vPortSetupTimerInterrupt
+ .text.xPortStartScheduler
+                0x0000000080001f76       0x2a build/../../Source/portable/GCC/RISC-V/port.o
+                0x0000000080001f76                xPortStartScheduler
+ .text          0x0000000080001fa0       0xc4 build/../../Source/portable/GCC/RISC-V/portASM.o
+                0x0000000080001fa0                pxPortInitialiseStack
+                0x0000000080001fea                xPortStartFirstTask
+                0x0000000080002048                freertos_risc_v_application_exception_handler
+                0x0000000080002056                freertos_risc_v_application_interrupt_handler
+ *fill*         0x0000000080002064       0x9c 
+ .text.freertos_risc_v_trap_handler
+                0x0000000080002100      0x1da build/../../Source/portable/GCC/RISC-V/portASM.o
+                0x0000000080002100                freertos_risc_v_trap_handler
+ .text          0x00000000800022da       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+                0x00000000800022da                __clzsi2
+ .text          0x0000000080002316       0xde c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+                0x0000000080002316                memcpy
+ .text          0x00000000800023f4       0xa8 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memset.o)
+                0x00000000800023f4                memset
+ .text          0x000000008000249c       0x58 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+                0x000000008000249c                srand
+                0x00000000800024aa                rand
+ .text          0x00000000800024f4       0x88 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+                0x00000000800024f4                _sprintf_r
+                0x0000000080002534                sprintf
+ .text          0x000000008000257c      0x11e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcmp.o)
+                0x000000008000257c                strcmp
+ .text          0x000000008000269a       0x62 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+                0x000000008000269a                strlen
+ .text          0x00000000800026fc     0x1cbe c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+                0x00000000800026fc                _svfprintf_r
+ .text          0x00000000800043ba      0x312 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+                0x00000000800043ba                _malloc_trim_r
+                0x0000000080004490                _free_r
+ .text          0x00000000800046cc     0x208c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+                0x00000000800058dc                _ldtoa_r
+                0x000000008000670e                _ldcheck
+ .text          0x0000000080006758       0x1a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+                0x0000000080006758                __localeconv_l
+                0x000000008000675e                _localeconv_r
+                0x0000000080006768                localeconv
+ .text          0x0000000080006772       0xb2 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+                0x0000000080006772                _setlocale_r
+                0x00000000800067c6                __locale_mb_cur_max
+                0x00000000800067d0                setlocale
+ .text          0x0000000080006824      0x5c0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                0x0000000080006824                _malloc_r
+ .text          0x0000000080006de4       0x4a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+                0x0000000080006de4                _mbtowc_r
+                0x0000000080006dee                __ascii_mbtowc
+ .text          0x0000000080006e2e       0x94 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+                0x0000000080006e2e                memchr
+ .text          0x0000000080006ec2        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+                0x0000000080006ec2                __malloc_lock
+                0x0000000080006ec4                __malloc_unlock
+ .text          0x0000000080006ec6      0xc08 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+                0x0000000080006ec6                _Balloc
+                0x0000000080006f2c                _Bfree
+                0x0000000080006f3e                __multadd
+                0x0000000080007024                __s2b
+                0x00000000800070e6                __hi0bits
+                0x000000008000712e                __lo0bits
+                0x00000000800071b8                __i2b
+                0x0000000080007224                __multiply
+                0x00000000800073c0                __pow5mult
+                0x0000000080007496                __lshift
+                0x00000000800075a6                __mcmp
+                0x00000000800075e6                __mdiff
+                0x000000008000777e                __ulp
+                0x00000000800077c4                __b2d
+                0x000000008000788c                __d2b
+                0x000000008000797e                __ratio
+                0x00000000800079da                _mprec_log10
+                0x0000000080007a40                __copybits
+                0x0000000080007a86                __any_on
+ .text          0x0000000080007ace       0x3a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+                0x0000000080007ace                _sbrk_r
+ .text          0x0000000080007b08       0x78 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+                0x0000000080007b08                frexp
+ .text          0x0000000080007b80       0x78 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+                0x0000000080007b80                strcpy
+ .text          0x0000000080007bf8       0x7a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+                0x0000000080007bf8                strncpy
+ .text          0x0000000080007c72      0xd10 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+                0x0000000080007c72                __ssprint_r
+                0x0000000080007d9e                _svfiprintf_r
+ .text          0x0000000080008982       0x2a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+                0x0000000080008982                _wctomb_r
+                0x000000008000898c                __ascii_wctomb
+ .text          0x00000000800089ac       0x4a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+                0x00000000800089ac                __assert_func
+                0x00000000800089ec                __assert
+ .text          0x00000000800089f6       0x82 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+                0x00000000800089f6                _calloc_r
+ .text          0x0000000080008a78       0x48 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+                0x0000000080008a78                _fiprintf_r
+                0x0000000080008a96                fiprintf
+ .text          0x0000000080008ac0       0xd0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+                0x0000000080008ac0                memmove
+ .text          0x0000000080008b90      0x3ea c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+                0x0000000080008b90                _realloc_r
+ .text          0x0000000080008f7a      0xe5a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+                0x0000000080009012                __sprint_r
+                0x0000000080009020                _vfiprintf_r
+                0x0000000080009d32                vfiprintf
+ .text          0x0000000080009dd4       0xf6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+                0x0000000080009dd4                __swsetup_r
+ .text          0x0000000080009eca       0x10 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+                0x0000000080009eca                abort
+ .text          0x0000000080009eda      0x216 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+                0x0000000080009eda                __sflush_r
+                0x000000008000a070                _fflush_r
+                0x000000008000a0a4                fflush
+ .text          0x000000008000a0f0      0x2a4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+                0x000000008000a0f4                _cleanup_r
+                0x000000008000a238                __sfmoreglue
+                0x000000008000a280                __sfp
+                0x000000008000a35a                _cleanup
+                0x000000008000a368                __sinit
+                0x000000008000a370                __sfp_lock_acquire
+                0x000000008000a372                __sfp_lock_release
+                0x000000008000a374                __sinit_lock_acquire
+                0x000000008000a376                __sinit_lock_release
+                0x000000008000a378                __fp_lock_all
+                0x000000008000a386                __fp_unlock_all
+ .text          0x000000008000a394      0x12c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+                0x000000008000a394                __fputwc
+                0x000000008000a458                _fputwc_r
+                0x000000008000a476                fputwc
+ .text          0x000000008000a4c0      0x32e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+                0x000000008000a4c0                __sfvwrite_r
+ .text          0x000000008000a7ee       0xe0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+                0x000000008000a7ee                _fwalk
+                0x000000008000a85a                _fwalk_reent
+ .text          0x000000008000a8ce      0x192 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+                0x000000008000a8ce                __smakebuf_r
+                0x000000008000a9de                __swhatbuf_r
+ .text          0x000000008000aa60      0x34e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+                0x000000008000aa60                _init_signal_r
+                0x000000008000aa9c                _signal_r
+                0x000000008000ab00                _raise_r
+                0x000000008000ab7a                __sigtramp_r
+                0x000000008000ac02                raise
+                0x000000008000ac7c                signal
+                0x000000008000ace8                _init_signal
+                0x000000008000ad26                __sigtramp
+ .text          0x000000008000adae       0x3e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+                0x000000008000adae                _kill_r
+                0x000000008000adea                _getpid_r
+ .text          0x000000008000adec       0xd0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+                0x000000008000adec                __sread
+                0x000000008000ae22                __seofread
+                0x000000008000ae26                __swrite
+                0x000000008000ae76                __sseek
+                0x000000008000aeb6                __sclose
+ .text          0x000000008000aebc      0x104 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+                0x000000008000aebc                __swbuf_r
+                0x000000008000afb4                __swbuf
+ .text          0x000000008000afc0       0x9e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+                0x000000008000afc0                _wcrtomb_r
+                0x000000008000b008                wcrtomb
+ .text          0x000000008000b05e       0x3e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+                0x000000008000b05e                _write_r
+ .text          0x000000008000b09c       0x38 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+                0x000000008000b09c                _close_r
+ .text          0x000000008000b0d4      0x100 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+                0x000000008000b154                _fclose_r
+                0x000000008000b192                fclose
+ .text          0x000000008000b1d4       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+                0x000000008000b1d4                _fstat_r
+ .text          0x000000008000b210       0x38 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+                0x000000008000b210                _isatty_r
+ .text          0x000000008000b248       0x3e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+                0x000000008000b248                _lseek_r
+ .text          0x000000008000b286       0x3e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+                0x000000008000b286                _read_r
+ .text          0x000000008000b2c4       0x34 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+                0x000000008000b2c4                _close
+ .text          0x000000008000b2f8       0x2a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+                0x000000008000b2f8                _exit
+ .text          0x000000008000b322       0x40 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+                0x000000008000b322                _fstat
+ .text          0x000000008000b362        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+                0x000000008000b362                _getpid
+ .text          0x000000008000b366       0x24 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+                0x000000008000b366                _isatty
+ .text          0x000000008000b38a       0x12 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+                0x000000008000b38a                _kill
+ .text          0x000000008000b39c       0x30 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+                0x000000008000b39c                _lseek
+ .text          0x000000008000b3cc       0x30 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+                0x000000008000b3cc                _read
+ .text          0x000000008000b3fc       0x68 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+                0x000000008000b3fc                _sbrk
+ .text          0x000000008000b464       0x30 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+                0x000000008000b464                _write
+ .text          0x000000008000b494       0x7c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+                0x000000008000b494                _conv_stat
+ .text          0x000000008000b510        0x6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+                0x000000008000b510                __errno
+ .text          0x000000008000b516      0x360 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                0x000000008000b516                __udivdi3
+ .text          0x000000008000b876      0x33e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+                0x000000008000b876                __umoddi3
+ .text          0x000000008000bbb4      0x53e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+                0x000000008000bbb4                __divdf3
+ .text          0x000000008000c0f2      0x440 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+                0x000000008000c0f2                __muldf3
+ .text          0x000000008000c532       0xa6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+                0x000000008000c532                __netf2
+                0x000000008000c532                __eqtf2
+ .text          0x000000008000c5d8       0xf4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+                0x000000008000c5d8                __gttf2
+                0x000000008000c5d8                __getf2
+ .text          0x000000008000c6cc       0xf4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+                0x000000008000c6cc                __lttf2
+                0x000000008000c6cc                __letf2
+ .text          0x000000008000c7c0      0xb0e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+                0x000000008000c7c0                __multf3
+ .text          0x000000008000d2ce      0xe66 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+                0x000000008000d2ce                __subtf3
+ .text          0x000000008000e134       0xbc c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+                0x000000008000e134                __fixtfsi
+ .text          0x000000008000e1f0       0xd2 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+                0x000000008000e1f0                __floatsitf
+ .text          0x000000008000e2c2      0x154 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+                0x000000008000e2c2                __extenddftf2
+ .text          0x000000008000e416      0x23c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+                0x000000008000e416                __trunctfdf2
+ *(.gnu.linkonce.t.*)
+
+.fini           0x000000008000e652        0x0
+ *(SORT_NONE(.fini))
+                0x000000008000e652                _etext = .
+
+.rodata.align   0x000000008000e654        0x0 load address 0x000000008000e652
+                0x000000008000e654                _rodata = .
+
+.rodata.start   0x000000008000e652        0x0
+                0x000000008000e652                _rodata_lma = LOADADDR (.rodata.start)
+
+.rodata         0x000000008000e658      0xdc8
+ *(.rdata)
+ *(.rodata .rodata.*)
+ .rodata.vMonitorTask.str1.4
+                0x000000008000e658       0xe1 build/main_blinky.o
+ *fill*         0x000000008000e739        0x3 
+ .rodata.main_blinky.str1.4
+                0x000000008000e73c       0x58 build/main_blinky.o
+ .rodata.str1.4
+                0x000000008000e794       0x2a build/main_blinky.o
+ *fill*         0x000000008000e7be        0x2 
+ .rodata.CSWTCH.13
+                0x000000008000e7c0       0x10 build/main_blinky.o
+ .rodata.vTaskStartScheduler.str1.4
+                0x000000008000e7d0        0x5 build/../../Source/tasks.o
+ *fill*         0x000000008000e7d5        0x3 
+ .rodata.prvCheckForValidListAndQueue.str1.4
+                0x000000008000e7d8        0x5 build/../../Source/timers.o
+ *fill*         0x000000008000e7dd        0x3 
+ .rodata.prvTimerTask
+                0x000000008000e7e0       0x28 build/../../Source/timers.o
+ .rodata.xTimerCreateTimerTask.str1.4
+                0x000000008000e808        0x8 build/../../Source/timers.o
+ .rodata        0x000000008000e810      0x100 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+                0x000000008000e810                __clz_tab
+ .rodata.str1.4
+                0x000000008000e910       0x42 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ *fill*         0x000000008000e952        0x2 
+ .rodata        0x000000008000e954      0x18c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ .rodata.str1.4
+                0x000000008000eae0       0x26 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ *fill*         0x000000008000eb06        0x2 
+ .rodata        0x000000008000eb08      0x252 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ *fill*         0x000000008000ed5a        0x2 
+ .rodata.str1.4
+                0x000000008000ed5c        0xe c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+                                         0x12 (size before relaxing)
+ *fill*         0x000000008000ed6a        0x2 
+ .rodata.str1.4
+                0x000000008000ed6c       0x79 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ *fill*         0x000000008000ede5        0x3 
+ .rodata        0x000000008000ede8      0x128 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+                0x000000008000edf8                __mprec_tens
+                0x000000008000eec0                __mprec_tinytens
+                0x000000008000eee8                __mprec_bigtens
+ .rodata.str1.4
+                0x000000008000ef10       0x2f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .rodata        0x000000008000ef10      0x18c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .rodata.str1.4
+                0x000000008000f09c       0x3f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+                                         0x43 (size before relaxing)
+ *fill*         0x000000008000f0db        0x1 
+ .rodata        0x000000008000f0dc      0x101 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+                0x000000008000f0dc                _ctype_
+ .rodata.str1.4
+                0x000000008000f1dd       0x2f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ *fill*         0x000000008000f1dd        0x3 
+ .rodata        0x000000008000f1e0      0x18c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ .rodata        0x000000008000f36c       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .rodata        0x000000008000f3a8       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .rodata        0x000000008000f3e4       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ *(.gnu.linkonce.r.*)
+                0x000000008000f420                . = ALIGN (0x4)
+                0x000000008000f420                _erodata = .
+
+.rela.dyn       0x000000008000f420        0x0
+ .rela.text.xPortStartScheduler
+                0x000000008000f420        0x0 build/main.o
+ .rela.init     0x000000008000f420        0x0 build/main.o
+ .rela.text.freertos_risc_v_trap_handler
+                0x000000008000f420        0x0 build/main.o
+
+.data.align     0x0000000080080000        0x0 load address 0x000000008000f420
+                0x0000000080080000                . = ALIGN (0x4)
+                0x0000000080080000                _data = .
+
+.data.start     0x0000000080080000        0x0 load address 0x000000008000f420
+                0x000000008000f420                _data_lma = LOADADDR (.data.start)
+
+.data           0x0000000080080000      0x9e4 load address 0x000000008000f420
+ *(.data .data.*)
+ .data          0x0000000080080000      0x428 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+ .data          0x0000000080080428      0x16c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+                0x0000000080080428                __global_locale
+ .data          0x0000000080080594      0x408 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                0x0000000080080594                __malloc_av_
+ *(.gnu.linkonce.d.*)
+                0x00000000800809a0                . = ALIGN (0x8)
+ *fill*         0x000000008008099c        0x4 
+                0x00000000800811a0                PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ .sdata.uxTopUsedPriority
+                0x00000000800809a0        0x4 build/../../Source/tasks.o
+ .sdata.pullNextTime
+                0x00000000800809a4        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x00000000800809a4                pullNextTime
+ .sdata.pxCriticalNesting
+                0x00000000800809a8        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x00000000800809a8                pxCriticalNesting
+ .sdata.xCriticalNesting
+                0x00000000800809ac        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x00000000800809ac                xCriticalNesting
+ .sdata         0x00000000800809b0        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+                0x00000000800809b0                _impure_ptr
+ .sdata         0x00000000800809b4        0x8 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                0x00000000800809b4                __malloc_sbrk_base
+                0x00000000800809b8                __malloc_trim_threshold
+ *(.sdata2 .sdata2.*)
+ *(.gnu.linkonce.s.*)
+                0x00000000800809c0                . = ALIGN (0x8)
+ *fill*         0x00000000800809bc        0x4 
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ .srodata.cst8  0x00000000800809c0       0x10 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ .srodata.cst8  0x00000000800809d0        0x8 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+ .srodata.uxTimerIncrementsForOneTick
+                0x00000000800809d8        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x00000000800809d8                uxTimerIncrementsForOneTick
+ .srodata.xISRStackTop
+                0x00000000800809dc        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x00000000800809dc                xISRStackTop
+ .srodata       0x00000000800809e0        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+                0x00000000800809e0                _global_impure_ptr
+                0x00000000800809e4                . = ALIGN (0x4)
+                0x00000000800809e4                _edata = .
+
+.tdata          0x000000008000fe04        0x0
+ *(.tdata .tdata.*)
+
+.tbss           0x000000008000fe04        0x0
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+                [!provide]                        PROVIDE (__tbss_end = .)
+                [!provide]                        PROVIDE (__tls_end = .)
+                [!provide]                        PROVIDE (__tdata_source = LOADADDR (.tdata))
+                [!provide]                        PROVIDE (__tdata_source_end = (LOADADDR (.tdata) + SIZEOF (.tdata)))
+                [!provide]                        PROVIDE (__tdata_size = SIZEOF (.tdata))
+                [!provide]                        PROVIDE (__tbss_offset = (ADDR (.tbss) - ADDR (.tdata)))
+                [!provide]                        PROVIDE (__tbss_start = ADDR (.tbss))
+                [!provide]                        PROVIDE (__tbss_size = SIZEOF (.tbss))
+                [!provide]                        PROVIDE (__tls_size = (__tls_end - ADDR (.tdata)))
+                [!provide]                        PROVIDE (__tls_align = MAX (ALIGNOF (.tdata), ALIGNOF (.tbss)))
+
+.bss.align      0x00000000800809e4        0x0 load address 0x000000008000fe04
+                0x00000000800809e4                . = ALIGN (0x4)
+                0x00000000800809e4                _bss = .
+
+.bss.start      0x00000000800809e4        0x0 load address 0x000000008000fe04
+                0x000000008000fe04                _bss_lma = LOADADDR (.bss.start)
+
+.bss            0x00000000800809f0     0xa218 load address 0x000000008000fe04
+ *(.sbss*)
+ .sbss.gAirQuality
+                0x00000000800809f0        0x4 build/main_blinky.o
+ .sbss.gHumidity
+                0x00000000800809f4        0x4 build/main_blinky.o
+ .sbss.gLight   0x00000000800809f8        0x4 build/main_blinky.o
+ .sbss.gTemperature
+                0x00000000800809fc        0x4 build/main_blinky.o
+ .sbss.xSensorQueue
+                0x0000000080080a00        0x4 build/main_blinky.o
+ .sbss.pxCurrentTCB
+                0x0000000080080a04        0x4 build/../../Source/tasks.o
+                0x0000000080080a04                pxCurrentTCB
+ .sbss.pxDelayedTaskList
+                0x0000000080080a08        0x4 build/../../Source/tasks.o
+ .sbss.pxOverflowDelayedTaskList
+                0x0000000080080a0c        0x4 build/../../Source/tasks.o
+ .sbss.uxCurrentNumberOfTasks
+                0x0000000080080a10        0x4 build/../../Source/tasks.o
+ .sbss.uxDeletedTasksWaitingCleanUp
+                0x0000000080080a14        0x4 build/../../Source/tasks.o
+ .sbss.uxSchedulerSuspended
+                0x0000000080080a18        0x4 build/../../Source/tasks.o
+ .sbss.uxTaskNumber
+                0x0000000080080a1c        0x4 build/../../Source/tasks.o
+ .sbss.uxTopReadyPriority
+                0x0000000080080a20        0x4 build/../../Source/tasks.o
+ .sbss.xIdleTaskHandles
+                0x0000000080080a24        0x4 build/../../Source/tasks.o
+ .sbss.xNextTaskUnblockTime
+                0x0000000080080a28        0x4 build/../../Source/tasks.o
+ .sbss.xNumOfOverflows
+                0x0000000080080a2c        0x4 build/../../Source/tasks.o
+ .sbss.xPendedTicks
+                0x0000000080080a30        0x4 build/../../Source/tasks.o
+ .sbss.xSchedulerRunning
+                0x0000000080080a34        0x4 build/../../Source/tasks.o
+ .sbss.xTickCount
+                0x0000000080080a38        0x4 build/../../Source/tasks.o
+ .sbss.xYieldPendings
+                0x0000000080080a3c        0x4 build/../../Source/tasks.o
+ .sbss.pxCurrentTimerList
+                0x0000000080080a40        0x4 build/../../Source/timers.o
+ .sbss.pxOverflowTimerList
+                0x0000000080080a44        0x4 build/../../Source/timers.o
+ .sbss.xLastTime.0
+                0x0000000080080a48        0x4 build/../../Source/timers.o
+ .sbss.xTimerQueue
+                0x0000000080080a4c        0x4 build/../../Source/timers.o
+ .sbss.xTimerTaskHandle
+                0x0000000080080a50        0x4 build/../../Source/timers.o
+ .sbss.pxEnd    0x0000000080080a54        0x4 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.xFreeBytesRemaining
+                0x0000000080080a58        0x4 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.xMinimumEverFreeBytesRemaining
+                0x0000000080080a5c        0x4 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.xNumberOfSuccessfulAllocations
+                0x0000000080080a60        0x4 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.xNumberOfSuccessfulFrees
+                0x0000000080080a64        0x4 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.xStart   0x0000000080080a68        0x8 build/../../Source/portable/MemMang/heap_4.o
+ .sbss.pullMachineTimerCompareRegister
+                0x0000000080080a70        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x0000000080080a70                pullMachineTimerCompareRegister
+ *fill*         0x0000000080080a74        0x4 
+ .sbss.ullNextTime
+                0x0000000080080a78        0x8 build/../../Source/portable/GCC/RISC-V/port.o
+                0x0000000080080a78                ullNextTime
+ .sbss.xTaskReturnAddress
+                0x0000000080080a80        0x4 build/../../Source/portable/GCC/RISC-V/port.o
+                0x0000000080080a80                xTaskReturnAddress
+ .sbss          0x0000000080080a84        0xc c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                0x0000000080080a84                __malloc_max_total_mem
+                0x0000000080080a88                __malloc_max_sbrked_mem
+                0x0000000080080a8c                __malloc_top_pad
+ .sbss          0x0000000080080a90        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+                0x0000000080080a90                errno
+ .sbss          0x0000000080080a94        0x4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+ *(.gnu.linkonce.sb.*)
+ *(.bss .bss.*)
+ .bss.xQueueRegistry
+                0x0000000080080a98       0x40 build/../../Source/queue.o
+                0x0000000080080a98                xQueueRegistry
+ .bss.pxReadyTasksLists
+                0x0000000080080ad8       0x78 build/../../Source/tasks.o
+ .bss.xDelayedTaskList1
+                0x0000000080080b50       0x14 build/../../Source/tasks.o
+ .bss.xDelayedTaskList2
+                0x0000000080080b64       0x14 build/../../Source/tasks.o
+ .bss.xPendingReadyList
+                0x0000000080080b78       0x14 build/../../Source/tasks.o
+ .bss.xSuspendedTaskList
+                0x0000000080080b8c       0x14 build/../../Source/tasks.o
+ .bss.xTasksWaitingTermination
+                0x0000000080080ba0       0x14 build/../../Source/tasks.o
+ .bss.xActiveTimerList1
+                0x0000000080080bb4       0x14 build/../../Source/timers.o
+ .bss.xActiveTimerList2
+                0x0000000080080bc8       0x14 build/../../Source/timers.o
+ .bss.ucHeap    0x0000000080080bdc     0x8000 build/../../Source/portable/MemMang/heap_4.o
+ *fill*         0x0000000080088bdc        0x4 
+ .bss.xISRStack
+                0x0000000080088be0     0x2000 build/../../Source/portable/GCC/RISC-V/port.o
+ .bss           0x000000008008abe0       0x28 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+                0x000000008008abe0                __malloc_current_mallinfo
+ *(.gnu.linkonce.b.*)
+ *(COMMON)
+                0x000000008008ac08                . = ALIGN (0x4)
+                0x000000008008ac08                _ebss = .
+                0x000000008008ac08                . = ALIGN (0x8)
+                0x000000008008ac08                _end = .
+
+.stack          0x000000008008ac08      0x134
+                0x000000008008ac10                . = ALIGN (0x10)
+ *fill*         0x000000008008ac08        0x8 
+                0x000000008008ad3c                . = (. + __stack_size)
+ *fill*         0x000000008008ac10      0x12c 
+                0x000000008008ad3c                _stack_top = .
+OUTPUT(build/RTOSDemo.axf elf32-littleriscv)
+
+.comment        0x0000000000000000       0x12
+ .comment       0x0000000000000000       0x12 build/main.o
+                                         0x13 (size before relaxing)
+ .comment       0x0000000000000012       0x13 build/main_blinky.o
+ .comment       0x0000000000000012       0x13 build/riscv-virt.o
+ .comment       0x0000000000000012       0x13 build/ns16550.o
+ .comment       0x0000000000000012       0x13 build/../../Source/list.o
+ .comment       0x0000000000000012       0x13 build/../../Source/queue.o
+ .comment       0x0000000000000012       0x13 build/../../Source/tasks.o
+ .comment       0x0000000000000012       0x13 build/../../Source/timers.o
+ .comment       0x0000000000000012       0x13 build/../../Source/portable/MemMang/heap_4.o
+ .comment       0x0000000000000012       0x13 build/../../Source/portable/GCC/RISC-V/port.o
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .comment       0x0000000000000012       0x13 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.riscv.attributes
+                0x0000000000000000       0x2b
+ .riscv.attributes
+                0x0000000000000000       0x2b build/main.o
+ .riscv.attributes
+                0x000000000000002b       0x2b build/main_blinky.o
+ .riscv.attributes
+                0x0000000000000056       0x2b build/riscv-virt.o
+ .riscv.attributes
+                0x0000000000000081       0x2b build/ns16550.o
+ .riscv.attributes
+                0x00000000000000ac       0x2b build/../../Source/list.o
+ .riscv.attributes
+                0x00000000000000d7       0x2b build/../../Source/queue.o
+ .riscv.attributes
+                0x0000000000000102       0x2b build/../../Source/tasks.o
+ .riscv.attributes
+                0x000000000000012d       0x2b build/../../Source/timers.o
+ .riscv.attributes
+                0x0000000000000158       0x2b build/../../Source/portable/MemMang/heap_4.o
+ .riscv.attributes
+                0x0000000000000183       0x2b build/../../Source/portable/GCC/RISC-V/port.o
+ .riscv.attributes
+                0x00000000000001ae       0x29 build/start.o
+ .riscv.attributes
+                0x00000000000001d7       0x29 build/../../Source/portable/GCC/RISC-V/portASM.o
+ .riscv.attributes
+                0x0000000000000200       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .riscv.attributes
+                0x000000000000022b       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .riscv.attributes
+                0x0000000000000256       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memcpy.o)
+ .riscv.attributes
+                0x0000000000000281       0x29 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memset.o)
+ .riscv.attributes
+                0x00000000000002aa       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-rand.o)
+ .riscv.attributes
+                0x00000000000002d5       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sprintf.o)
+ .riscv.attributes
+                0x0000000000000300       0x29 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcmp.o)
+ .riscv.attributes
+                0x0000000000000329       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strlen.o)
+ .riscv.attributes
+                0x0000000000000354       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfprintf.o)
+ .riscv.attributes
+                0x000000000000037f       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-freer.o)
+ .riscv.attributes
+                0x00000000000003aa       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-impure.o)
+ .riscv.attributes
+                0x00000000000003d5       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ldtoa.o)
+ .riscv.attributes
+                0x0000000000000400       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-localeconv.o)
+ .riscv.attributes
+                0x000000000000042b       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-locale.o)
+ .riscv.attributes
+                0x0000000000000456       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mallocr.o)
+ .riscv.attributes
+                0x0000000000000481       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mbtowc_r.o)
+ .riscv.attributes
+                0x00000000000004ac       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memchr.o)
+ .riscv.attributes
+                0x00000000000004d7       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mlock.o)
+ .riscv.attributes
+                0x0000000000000502       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-mprec.o)
+ .riscv.attributes
+                0x000000000000052d       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-sbrkr.o)
+ .riscv.attributes
+                0x0000000000000558       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-s_frexp.o)
+ .riscv.attributes
+                0x0000000000000583       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strcpy.o)
+ .riscv.attributes
+                0x00000000000005ae       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-strncpy.o)
+ .riscv.attributes
+                0x00000000000005d9       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-svfiprintf.o)
+ .riscv.attributes
+                0x0000000000000604       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wctomb_r.o)
+ .riscv.attributes
+                0x000000000000062f       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-assert.o)
+ .riscv.attributes
+                0x000000000000065a       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-callocr.o)
+ .riscv.attributes
+                0x0000000000000685       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-ctype_.o)
+ .riscv.attributes
+                0x00000000000006b0       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fiprintf.o)
+ .riscv.attributes
+                0x00000000000006db       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-memmove-stub.o)
+ .riscv.attributes
+                0x0000000000000706       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reallocr.o)
+ .riscv.attributes
+                0x0000000000000731       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-reent.o)
+ .riscv.attributes
+                0x000000000000075c       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-vfiprintf.o)
+ .riscv.attributes
+                0x0000000000000787       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wsetup.o)
+ .riscv.attributes
+                0x00000000000007b2       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-abort.o)
+ .riscv.attributes
+                0x00000000000007dd       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fflush.o)
+ .riscv.attributes
+                0x0000000000000808       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-findfp.o)
+ .riscv.attributes
+                0x0000000000000833       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fputwc.o)
+ .riscv.attributes
+                0x000000000000085e       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fvwrite.o)
+ .riscv.attributes
+                0x0000000000000889       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fwalk.o)
+ .riscv.attributes
+                0x00000000000008b4       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-makebuf.o)
+ .riscv.attributes
+                0x00000000000008df       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signal.o)
+ .riscv.attributes
+                0x000000000000090a       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-signalr.o)
+ .riscv.attributes
+                0x0000000000000935       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-stdio.o)
+ .riscv.attributes
+                0x0000000000000960       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wbuf.o)
+ .riscv.attributes
+                0x000000000000098b       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-wcrtomb.o)
+ .riscv.attributes
+                0x00000000000009b6       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-writer.o)
+ .riscv.attributes
+                0x00000000000009e1       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-closer.o)
+ .riscv.attributes
+                0x0000000000000a0c       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fclose.o)
+ .riscv.attributes
+                0x0000000000000a37       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-fstatr.o)
+ .riscv.attributes
+                0x0000000000000a62       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-isattyr.o)
+ .riscv.attributes
+                0x0000000000000a8d       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-lseekr.o)
+ .riscv.attributes
+                0x0000000000000ab8       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-readr.o)
+ .riscv.attributes
+                0x0000000000000ae3       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_close.o)
+ .riscv.attributes
+                0x0000000000000b0e       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_exit.o)
+ .riscv.attributes
+                0x0000000000000b39       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_fstat.o)
+ .riscv.attributes
+                0x0000000000000b64       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_getpid.o)
+ .riscv.attributes
+                0x0000000000000b8f       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_isatty.o)
+ .riscv.attributes
+                0x0000000000000bba       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_kill.o)
+ .riscv.attributes
+                0x0000000000000be5       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_lseek.o)
+ .riscv.attributes
+                0x0000000000000c10       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_read.o)
+ .riscv.attributes
+                0x0000000000000c3b       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_sbrk.o)
+ .riscv.attributes
+                0x0000000000000c66       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_write.o)
+ .riscv.attributes
+                0x0000000000000c91       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libgloss.a(sys_conv_stat.o)
+ .riscv.attributes
+                0x0000000000000cbc       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32\libc.a(lib_a-errno.o)
+ .riscv.attributes
+                0x0000000000000ce7       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .riscv.attributes
+                0x0000000000000d12       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .riscv.attributes
+                0x0000000000000d3d       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .riscv.attributes
+                0x0000000000000d68       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .riscv.attributes
+                0x0000000000000d93       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .riscv.attributes
+                0x0000000000000dbe       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .riscv.attributes
+                0x0000000000000de9       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .riscv.attributes
+                0x0000000000000e14       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .riscv.attributes
+                0x0000000000000e3f       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .riscv.attributes
+                0x0000000000000e6a       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .riscv.attributes
+                0x0000000000000e95       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .riscv.attributes
+                0x0000000000000ec0       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .riscv.attributes
+                0x0000000000000eeb       0x2b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_info     0x0000000000000000     0x5810
+ .debug_info    0x0000000000000000      0x144 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_info    0x0000000000000144       0xd7 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .debug_info    0x000000000000021b      0x7b2 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_info    0x00000000000009cd      0x80c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_info    0x00000000000011d9      0x72a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_info    0x0000000000001903      0x766 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_info    0x0000000000002069      0x265 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_info    0x00000000000022ce      0x263 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_info    0x0000000000002531      0x263 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_info    0x0000000000002794     0x12b0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_info    0x0000000000003a44      0xe65 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_info    0x00000000000048a9      0x28a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_info    0x0000000000004b33      0x3bd c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_info    0x0000000000004ef0      0x40a c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_info    0x00000000000052fa      0x516 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_abbrev   0x0000000000000000     0x1602
+ .debug_abbrev  0x0000000000000000       0xca c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_abbrev  0x00000000000000ca       0x70 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .debug_abbrev  0x000000000000013a      0x19d c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x00000000000002d7      0x1b9 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x0000000000000490      0x173 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_abbrev  0x0000000000000603      0x185 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_abbrev  0x0000000000000788      0x159 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_abbrev  0x00000000000008e1      0x16c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_abbrev  0x0000000000000a4d      0x16c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_abbrev  0x0000000000000bb9      0x1c7 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_abbrev  0x0000000000000d80      0x1d6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_abbrev  0x0000000000000f56      0x180 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_abbrev  0x00000000000010d6      0x1c9 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_abbrev  0x000000000000129f      0x1bd c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_abbrev  0x000000000000145c      0x1a6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_loc      0x0000000000000000     0xd0ae
+ .debug_loc     0x0000000000000000       0x6b c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_loc     0x000000000000006b      0xbcd c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_loc     0x0000000000000c38      0x930 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_loc     0x0000000000001568     0x1494 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_loc     0x00000000000029fc      0xd56 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_loc     0x0000000000003752       0x87 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_loc     0x00000000000037d9      0x134 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_loc     0x000000000000390d      0x134 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_loc     0x0000000000003a41     0x6895 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_loc     0x000000000000a2d6     0x1f72 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_loc     0x000000000000c248      0x322 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_loc     0x000000000000c56a      0x1e3 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_loc     0x000000000000c74d      0x3f4 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_loc     0x000000000000cb41      0x56d c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_aranges  0x0000000000000000      0x1d8
+ .debug_aranges
+                0x0000000000000000       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_aranges
+                0x0000000000000020       0x18 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .debug_aranges
+                0x0000000000000038       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x0000000000000058       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_aranges
+                0x0000000000000078       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_aranges
+                0x0000000000000098       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_aranges
+                0x00000000000000b8       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_aranges
+                0x00000000000000d8       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_aranges
+                0x00000000000000f8       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_aranges
+                0x0000000000000118       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_aranges
+                0x0000000000000138       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_aranges
+                0x0000000000000158       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_aranges
+                0x0000000000000178       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_aranges
+                0x0000000000000198       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_aranges
+                0x00000000000001b8       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_ranges   0x0000000000000000     0x15e0
+ .debug_ranges  0x0000000000000000       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_ranges  0x0000000000000020       0xf8 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_ranges  0x0000000000000118       0xd8 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_ranges  0x00000000000001f0      0x198 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_ranges  0x0000000000000388      0x1e0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_ranges  0x0000000000000568       0x60 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_ranges  0x00000000000005c8       0x78 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_ranges  0x0000000000000640       0x78 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_ranges  0x00000000000006b8      0x810 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_ranges  0x0000000000000ec8      0x4a0 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_ranges  0x0000000000001368       0x70 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_ranges  0x00000000000013d8       0x88 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_ranges  0x0000000000001460       0x60 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_ranges  0x00000000000014c0      0x120 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_line     0x0000000000000000     0x9486
+ .debug_line    0x0000000000000000       0xfa c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_line    0x00000000000000fa       0x6e c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .debug_line    0x0000000000000168      0x764 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+ .debug_line    0x00000000000008cc      0x808 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+ .debug_line    0x00000000000010d4      0xf7f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_line    0x0000000000002053      0xdba c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_line    0x0000000000002e0d      0x2b9 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_line    0x00000000000030c6      0x394 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_line    0x000000000000345a      0x394 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_line    0x00000000000037ee     0x229c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_line    0x0000000000005a8a     0x2749 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_line    0x00000000000081d3      0x324 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_line    0x00000000000084f7      0x31f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_line    0x0000000000008816      0x561 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_line    0x0000000000008d77      0x70f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+
+.debug_str      0x0000000000000000      0xe84
+ .debug_str     0x0000000000000000      0x1f5 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+                                        0x24e (size before relaxing)
+ .debug_str     0x00000000000001f5      0x231 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clz.o)
+ .debug_str     0x00000000000001f5      0x141 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_udivdi3.o)
+                                        0x2ea (size before relaxing)
+ .debug_str     0x0000000000000336        0xa c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_umoddi3.o)
+                                        0x2ea (size before relaxing)
+ .debug_str     0x0000000000000340      0x22c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+                                        0x407 (size before relaxing)
+ .debug_str     0x000000000000056c      0x176 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+                                        0x45f (size before relaxing)
+ .debug_str     0x00000000000006e2       0xa2 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+                                        0x253 (size before relaxing)
+ .debug_str     0x0000000000000784       0x73 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+                                        0x277 (size before relaxing)
+ .debug_str     0x00000000000007f7       0x4f c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+                                        0x277 (size before relaxing)
+ .debug_str     0x0000000000000846      0x2c1 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+                                        0x5fe (size before relaxing)
+ .debug_str     0x0000000000000b07      0x1a6 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+                                        0x4df (size before relaxing)
+ .debug_str     0x0000000000000cad       0x66 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+                                        0x2bb (size before relaxing)
+ .debug_str     0x0000000000000d13       0x84 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+                                        0x3a3 (size before relaxing)
+ .debug_str     0x0000000000000d97       0x68 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+                                        0x2f0 (size before relaxing)
+ .debug_str     0x0000000000000dff       0x85 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
+                                        0x41e (size before relaxing)
+
+.debug_frame    0x0000000000000000      0x2fc
+ .debug_frame   0x0000000000000000       0x20 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(_clzsi2.o)
+ .debug_frame   0x0000000000000020       0x58 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(divdf3.o)
+ .debug_frame   0x0000000000000078       0x54 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(muldf3.o)
+ .debug_frame   0x00000000000000cc       0x2c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(eqtf2.o)
+ .debug_frame   0x00000000000000f8       0x2c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(getf2.o)
+ .debug_frame   0x0000000000000124       0x2c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(letf2.o)
+ .debug_frame   0x0000000000000150       0x68 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(multf3.o)
+ .debug_frame   0x00000000000001b8       0x5c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(subtf3.o)
+ .debug_frame   0x0000000000000214       0x2c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(fixtfsi.o)
+ .debug_frame   0x0000000000000240       0x40 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(floatsitf.o)
+ .debug_frame   0x0000000000000280       0x40 c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(extenddftf2.o)
+ .debug_frame   0x00000000000002c0       0x3c c:/sysgcc/risc-v/bin/../lib/gcc/riscv64-unknown-elf/10.1.0/rv32imac/ilp32\libgcc.a(trunctfdf2.o)
